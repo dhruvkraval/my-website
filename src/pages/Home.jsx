@@ -2,7 +2,7 @@ import React from 'react';
 import portrait from '../assets/profile-pic-modified.png';
 
 const experience = [
-  { company: 'Stripe', role: 'Software Engineer', date: 'Starting Aug 2026', location: 'San Francisco, CA' },
+  { company: 'Stripe', role: 'Software Engineer', date: 'Aug 2026 – Present', location: 'San Francisco, CA' },
   { company: 'Capital One', role: 'Software Engineering Intern', date: 'Jun – Aug 2025', location: 'New York City, NY' },
   { company: 'Honeywell', role: 'Software Engineering Intern', date: 'Jun 2023 – Aug 2024', location: 'Kansas City, MO' },
 ];
@@ -13,7 +13,7 @@ export default function Home() {
       <div className="home-top">
         <div className="home-bio">
           <p>
-            I'm Dhruv Raval. I grew up in Illinois, graduated from UIUC and currently work at Stripe in SF. This is my personal site, where I share professional updates and things I find interesting.
+            I'm Dhruv Raval. I graduated from UIUC where I studied Computer Science and Economics. I currently work in infrastructure at Stripe in SF, where my team manages the systems that almost all of Stripe's payments traffic flows through. I love distributed systems and software engineering! Feel free to reach out to connect.
           </p>
           <div className="home-links">
             <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">resume</a>
@@ -45,8 +45,8 @@ export default function Home() {
         <li style={{ marginBottom: '4px', color: '#333' }}>I am a proud Illinois alum! Hail to the <span style={{ color: '#e84a27', fontWeight: 600 }}>Orange</span>!</li>
         <li style={{ marginBottom: '4px', color: '#333' }}>I love sports! I do production work on a sports podcast called <a href="https://www.youtube.com/@raw__room" target="_blank" rel="noopener noreferrer">Raw Room</a> and love football and basketball.</li>
         <li style={{ marginBottom: '4px', color: '#333' }}>I started my college career at Iowa State. Still a big fan of Cyclone Athletics!</li>
-        <li style={{ marginBottom: '4px', color: '#333' }}>Currently, I am trying to learn about psychology and history. I will post <a href="/books">books</a> and <a href="/research">research</a> here when I find anything good.</li>
-        <li style={{ marginBottom: '4px', color: '#333' }}>I want to get better at photography.</li>
+        <li style={{ marginBottom: '4px', color: '#333' }}>I like to read.</li>
+        <li style={{ marginBottom: '4px', color: '#333' }}>I am an avid photographer.</li>
       </ul>
     </>
   );

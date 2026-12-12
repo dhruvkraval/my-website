@@ -24,6 +24,21 @@ const generalBooks = [
     link: '/book-of-elon',
     note: 'A list of good quotes from this book.',
   },
+  {
+    title: 'The Black Swan: The Impact of the Highly Improbable',
+    author: 'Nassim Nicholas Taleb',
+    note: '',
+  },
+  {
+    title: 'Antifragile',
+    author: 'Nassim Nicholas Taleb',
+    note: '',
+  },
+  {
+    title: 'Skin in the Game: Hidden Asymmetries in Daily Life',
+    author: 'Nassim Nicholas Taleb',
+    note: '',
+  },
 ];
 
 const psychologyBooks = [
@@ -38,6 +53,11 @@ const historyBooks = [
   {
     title: 'India After Gandhi: The History of the World\'s Largest Democracy',
     author: 'Ramachandra Guha',
+    note: '',
+  },
+  {
+    title: 'Dot.con: How America Lost Its Mind and Money in the Internet Era ― A History of the Internet Stock Boom and Bust',
+    author: 'John Cassidy',
     note: '',
   },
 ];
