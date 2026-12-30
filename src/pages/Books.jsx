@@ -39,6 +39,11 @@ const generalBooks = [
     author: 'Nassim Nicholas Taleb',
     note: '',
   },
+  {
+    title: 'An Enquiry Concerning Human Understanding',
+    author: 'David Hume',
+    note: '',
+  },
 ];
 
 const psychologyBooks = [
